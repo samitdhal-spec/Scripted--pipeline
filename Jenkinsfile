@@ -20,7 +20,7 @@ stage('Contineous Test')
  //For downloading testing jar files
  git branch: 'main', url: 'https://github.com/sysgeeks4u/Functional-Testing.git'
  //To run testing.jar files
- sh 'jave -jar /var/lib/jenkins/workspace/Scripted-Pipeline/testing.jar'
+ sh 'java -jar /var/lib/jenkins/workspace/Scripted-Pipeline/testing.jar'
 
 }
 stage('contineous deploy to production server')
